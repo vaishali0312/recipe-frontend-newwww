@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "/api",
+  baseURL: "https://recipe-backend-neww.onrender.com",
 });
 
 API.interceptors.request.use((req) => {
